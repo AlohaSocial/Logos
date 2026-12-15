@@ -1,0 +1,123 @@
+{
+  "name": "aloha-social-brand",
+  "version": "1.0.0",
+  "description": "Aloha Social design tokens. Source: AlohaSocial/Logos. Brand palette: Coral #E8604C, Deep sea #0F4C5C, Sand #FBF4EA.",
+  "color": {
+    "core": {
+      "coral": { "value": "#E8604C", "rgb": "232, 96, 76", "role": "The mark, actions and accents (graphic colour)." },
+      "deep-sea": { "value": "#0F4C5C", "rgb": "15, 76, 92", "role": "Wordmark, headings, text that must be read at length." },
+      "sand": { "value": "#FBF4EA", "rgb": "251, 244, 234", "role": "Backgrounds, reverse wordmark, breathing room." }
+    },
+    "coralScale": {
+      "coral-soft": "#FBE3DE",
+      "tint-75-white": "#F9D7D2",
+      "tint-50-white": "#F4B0A6",
+      "tint-25-white": "#EE8879",
+      "brand": "#E8604C",
+      "shade-15-black": "#C55241",
+      "text-safe": "#B14330",
+      "strong": "#963A2B",
+      "on-dark": "#FFC0B4",
+      "dark": "#EF7A66"
+    },
+    "deepSeaScale": {
+      "soft": "#E2EDF0",
+      "tint-90-white": "#E7EDEF",
+      "tint-75-white": "#C3D2D6",
+      "tint-50-white": "#87A6AE",
+      "tint-25-white": "#4B7985",
+      "brand": "#0F4C5C",
+      "shade-25-black": "#0B3945",
+      "shade-50-black": "#08262E",
+      "on-dark": "#9ED4E6"
+    },
+    "sandScale": {
+      "canvas": "#FBF4EA",
+      "surface-2": "#F7EFE3",
+      "toward-black-5": "#EEE8DE",
+      "line": "#E9DFD1",
+      "toward-black-10": "#E2DCD3",
+      "line-strong": "#D9CDBA",
+      "toward-black-20": "#C9C3BB"
+    },
+    "semantic": {
+      "light": {
+        "canvas": "#FBF4EA",
+        "surface": "#FFFFFF",
+        "surface-2": "#F7EFE3",
+        "ink": "#1C2F37",
+        "ink-strong": "#0F4C5C",
+        "muted": "#5F7078",
+        "line": "#E9DFD1",
+        "line-strong": "#D9CDBA",
+        "coral": "#B14330",
+        "coral-strong": "#963A2B",
+        "coral-brand": "#E8604C",
+        "coral-on-dark": "#FFC0B4",
+        "coral-soft": "#FBE3DE",
+        "sea": "#0F4C5C",
+        "sea-soft": "#E2EDF0",
+        "sand": "#FBF4EA",
+        "deepsea": "#0F4C5C"
+      },
+      "dark": {
+        "canvas": "#0D2029",
+        "surface": "#132B35",
+        "surface-2": "#17323E",
+        "ink": "#F4EEE4",
+        "ink-strong": "#FDF8EF",
+        "muted": "#A0B2B9",
+        "line": "rgb(255 255 255 / 0.11)",
+        "line-strong": "rgb(255 255 255 / 0.22)",
+        "coral": "#EF7A66",
+        "coral-strong": "#F5917F",
+        "coral-brand": "#EF7A66",
+        "coral-on-dark": "#FFC0B4",
+        "coral-soft": "rgb(232 96 76 / 0.16)",
+        "sea": "#9ED4E6",
+        "sea-soft": "rgb(158 212 230 / 0.14)",
+        "sand": "#FBF4EA",
+        "deepsea": "#0F4C5C"
+      }
+    },
+    "contrast": [
+      { "pair": "ink #1C2F37 on sand #FBF4EA", "ratio": "12.73:1", "verdict": "AAA" },
+      { "pair": "deep sea #0F4C5C on sand #FBF4EA", "ratio": "8.71:1", "verdict": "AAA" },
+      { "pair": "deep sea #0F4C5C on white", "ratio": "9.51:1", "verdict": "AAA" },
+      { "pair": "sand #FBF4EA on deep sea #0F4C5C", "ratio": "8.71:1", "verdict": "AAA" },
+      { "pair": "muted #5F7078 on sand #FBF4EA", "ratio": "4.72:1", "verdict": "AA normal (secondary text only)" },
+      { "pair": "muted #5F7078 on white", "ratio": "5.15:1", "verdict": "AA" },
+      { "pair": "coral brand #E8604C on white", "ratio": "3.38:1", "verdict": "Large/graphic only, fails AA normal" },
+      { "pair": "coral brand #E8604C on sand #FBF4EA", "ratio": "3.10:1", "verdict": "Large/graphic only, fails AA normal" },
+      { "pair": "coral text #B14330 on white", "ratio": "5.65:1", "verdict": "AA" },
+      { "pair": "coral text #B14330 on sand #FBF4EA", "ratio": "5.18:1", "verdict": "AA" },
+      { "pair": "white on coral text #B14330", "ratio": "5.65:1", "verdict": "AA (primary button)" },
+      { "pair": "coral strong #963A2B on white", "ratio": "7.15:1", "verdict": "AAA" },
+      { "pair": "coral on-dark #FFC0B4 on deep sea #0F4C5C", "ratio": "6.09:1", "verdict": "AA" },
+      { "pair": "ink dark #F4EEE4 on canvas dark #0D2029", "ratio": "14.49:1", "verdict": "AAA" },
+      { "pair": "sea dark #9ED4E6 on canvas dark #0D2029", "ratio": "10.36:1", "verdict": "AAA" },
+      { "pair": "coral dark #EF7A66 on canvas dark #0D2029", "ratio": "6.09:1", "verdict": "AA" },
+      { "pair": "muted dark #A0B2B9 on canvas dark #0D2029", "ratio": "7.62:1", "verdict": "AAA" }
+    ]
+  },
+  "typography": {
+    "display": { "fontFamily": "Fredoka", "weights": "300-700", "license": "SIL Open Font License", "use": "Wordmark (as outlines in logo files) and headings on aloha.social" },
+    "body": { "fontFamily": "Public Sans", "weights": "100-900", "license": "SIL Open Font License", "use": "Body copy and interface text", "fallback": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif" },
+    "mono": { "fontFamily": "IBM Plex Mono", "weights": "400-600", "license": "SIL Open Font License", "use": "Labels, code, data, serials" },
+    "scale": {
+      "display": { "fontSize": "2.6rem", "lineHeight": 1.12, "letterSpacing": "-0.03em" },
+      "h1": { "fontSize": "2.15rem-2.4rem", "lineHeight": 1.15, "letterSpacing": "-0.02em" },
+      "h2": { "fontSize": "1.35rem-1.5rem", "lineHeight": 1.2, "letterSpacing": "-0.015em" },
+      "lead": { "fontSize": "1.1rem-1.15rem", "lineHeight": 1.55 },
+      "body": { "fontSize": "1rem", "lineHeight": 1.6 },
+      "small": { "fontSize": "0.85rem-0.9rem", "lineHeight": 1.5 },
+      "eyebrow": { "fontSize": "0.7rem-0.8rem", "lineHeight": 1.3, "letterSpacing": "0.08em", "textTransform": "uppercase" }
+    }
+  },
+  "spacing": { "4": "0.25rem", "8": "0.5rem", "12": "0.75rem", "16": "1rem", "20": "1.25rem", "24": "1.5rem", "32": "2rem", "40": "2.5rem", "48": "3rem", "64": "4rem", "80": "5rem", "96": "6rem" },
+  "width": { "page": "72rem", "read": "46rem", "gutter": "clamp(1rem, 4vw, 2rem)" },
+  "radius": { "small": "6px", "medium": "10px", "card": "16px", "pill": "999px" },
+  "shadow": { "subtle": "0 1px 2px rgb(15 76 92 / 0.06)" },
+  "focus": { "outline": "3px solid coral", "offset": "2px" },
+  "motion": { "transition": "120-200ms ease", "reducedMotion": "disable transitions and animations" }
+}

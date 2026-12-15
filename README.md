@@ -2,6 +2,26 @@
 
 The "@ stamen hibiscus" mark. All text is converted to outlines, so the SVGs look the same everywhere without needing the Fredoka font installed.
 
+## Design concept & guidelines
+
+The complete design concept — brand principles, logo use, colour
+system with measured contrast values, typography, spacing/layout,
+components, dark mode and accessibility — is in
+**[docs/design-guidelines.md](docs/design-guidelines.md)**.
+
+Machine-readable values: **[design-tokens.json](design-tokens.json)**
+(core palette, derived scales, light/dark semantic tokens, type,
+spacing, radii) and **[aloha-brand.css](aloha-brand.css)** (the same
+tokens as CSS custom properties). The one-page visual summary:
+
+![Aloha Social brand sheet](docs/brand-sheet.png)
+
+Short version: **Coral is the action, deep sea is the voice, sand is
+the room.** Keep clear space around the logo, use the files as
+published, load fonts only self-hosted, and keep text coral to the
+text-safe step (`#B14330`) — brand coral `#E8604C` is a graphic
+colour (3.38:1 on white), not a text colour.
+
 ## Colors
 - Coral `#E8604C` (flower)
 - Deep sea `#0F4C5C` (wordmark, one-color version)

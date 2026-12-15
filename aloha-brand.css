@@ -1,0 +1,88 @@
+/*
+ * Aloha Social brand tokens (AlohaSocial/Logos, design guidelines v1.0).
+ * Coral #E8604C · Deep sea #0F4C5C · Sand #FBF4EA.
+ * Copy into a product stylesheet; map product variables to these names.
+ * Dark values apply via prefers-color-scheme or [data-theme="dark"].
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Fixed brand values, never remapped by the theme */
+  --aloha-sand: #fbf4ea;
+  --aloha-deepsea: #0f4c5c;
+  --aloha-coral-brand: #e8604c;
+
+  /* Semantic tokens (light) */
+  --canvas: #fbf4ea;
+  --surface: #ffffff;
+  --surface-2: #f7efe3;
+  --ink: #1c2f37;
+  --ink-strong: #0f4c5c;
+  --muted: #5f7078;
+  --line: #e9dfd1;
+  --line-strong: #d9cdba;
+  --coral: #b14330;
+  --coral-strong: #963a2b;
+  --coral-soft: #fbe3de;
+  --coral-on-dark: #ffc0b4;
+  --sea: #0f4c5c;
+  --sea-soft: #e2edf0;
+
+  /* Type (self-host the faces; never load from a third party) */
+  --font-display: "Fredoka", "Public Sans", system-ui, sans-serif;
+  --font-public: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono-brand: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --width-page: 72rem;
+  --width-read: 46rem;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --radius-small: 6px;
+  --radius: 10px;
+  --shadow-subtle: 0 1px 2px rgb(15 76 92 / 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --canvas: #0d2029;
+    --surface: #132b35;
+    --surface-2: #17323e;
+    --ink: #f4eee4;
+    --ink-strong: #fdf8ef;
+    --muted: #a0b2b9;
+    --line: rgb(255 255 255 / 0.11);
+    --line-strong: rgb(255 255 255 / 0.22);
+    --coral: #ef7a66;
+    --coral-strong: #f5917f;
+    --coral-brand: #ef7a66;
+    --coral-soft: rgb(232 96 76 / 0.16);
+    --sea: #9ed4e6;
+    --sea-soft: rgb(158 212 230 / 0.14);
+
+    --shadow-subtle: 0 1px 2px rgb(0 0 0 / 0.35);
+  }
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --canvas: #0d2029;
+  --surface: #132b35;
+  --surface-2: #17323e;
+  --ink: #f4eee4;
+  --ink-strong: #fdf8ef;
+  --muted: #a0b2b9;
+  --line: rgb(255 255 255 / 0.11);
+  --line-strong: rgb(255 255 255 / 0.22);
+  --coral: #ef7a66;
+  --coral-strong: #f5917f;
+  --coral-brand: #ef7a66;
+  --coral-soft: rgb(232 96 76 / 0.16);
+  --sea: #9ed4e6;
+  --sea-soft: rgb(158 212 230 / 0.14);
+
+  --shadow-subtle: 0 1px 2px rgb(0 0 0 / 0.35);
+}

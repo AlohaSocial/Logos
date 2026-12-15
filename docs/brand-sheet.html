@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aloha Social — Brand sheet</title>
+<style>
+  :root{
+    --canvas:#fbf4ea; --surface:#fff; --surface-2:#f7efe3; --ink:#1c2f37;
+    --ink-strong:#0f4c5c; --muted:#5f7078; --line:#e9dfd1; --line-strong:#d9cdba;
+    --coral:#b14330; --coral-strong:#963a2b; --coral-brand:#e8604c; --coral-soft:#fbe3de;
+    --sea:#0f4c5c; --sea-soft:#e2edf0;
+    --font:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font);line-height:1.55}
+  .wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+  header.top{background:var(--surface);border-bottom:1px solid var(--line)}
+  .top-inner{display:flex;align-items:center;gap:.7rem;padding:.85rem 0}
+  .top-inner img{height:2.05rem;width:auto;display:block}
+  .divider{width:1px;height:1.65rem;background:var(--line)}
+  .product{color:var(--ink-strong);font-weight:700;font-size:1.05rem}
+  main{padding:2.5rem 0 3.5rem}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--coral)}
+  h1{font-size:2.3rem;line-height:1.12;letter-spacing:-.02em;color:var(--ink-strong);margin:.4rem 0 .6rem}
+  h2{font-size:1.35rem;color:var(--ink-strong);margin:2.4rem 0 .4rem}
+  h2:first-of-type{margin-top:0}
+  p.lead{font-size:1.12rem;max-width:46rem;margin:0 0 1rem}
+  p{max-width:46rem;margin:0 0 1rem}
+  .muted{color:var(--muted)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:44rem){.grid3,.grid2{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .swatch{height:8.5rem;display:flex;align-items:flex-end;padding:1rem}
+  .swatch code{font-family:var(--mono);font-size:.82rem}
+  .card-body{padding:1rem 1.1rem}
+  .card-body h3{margin:0 0 .25rem;color:var(--ink-strong);font-size:1.05rem}
+  .card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+  .logo-cell{display:grid;place-items:center;background:var(--surface);padding:1.6rem}
+  .logo-cell.dark{background:#0f4c5c}
+  .logo-cell img{height:3.4rem;width:auto}
+  .logo-cell img.tall{height:5.2rem}
+  .btn{display:inline-block;border:1px solid var(--coral);border-radius:6px;padding:.55rem 1.05rem;font:inherit;font-weight:600;text-decoration:none;margin-right:.5rem}
+  .btn-primary{background:var(--coral);color:#fff}
+  .btn-primary:hover{background:var(--coral-strong)}
+  .btn-sea{background:var(--sea);color:#fff;border-color:var(--sea)}
+  .btn-outline{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+  .btn-outline:hover{border-color:var(--coral);color:var(--coral)}
+  .btn-quiet{background:none;border-color:transparent;color:var(--ink)}
+  .btn-quiet:hover{color:var(--coral)}
+  .badge{display:inline-block;padding:.15rem .6rem;border-radius:999px;font-size:.8rem;font-weight:600;background:var(--coral-soft);color:var(--coral)}
+  .badge.sea{background:var(--sea-soft);color:var(--ink-strong)}
+  .demo-nav{display:flex;gap:1.4rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem}
+  .demo-nav a{color:var(--ink);text-decoration:none;padding:.35rem .1rem;border-bottom:2px solid transparent}
+  .demo-nav a.current{border-bottom-color:var(--sea);color:var(--ink-strong);font-weight:600}
+  .demo-nav a:not(.current):hover{border-bottom-color:var(--sea);color:var(--ink-strong)}
+  .type-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .type-table th,.type-table td{text-align:left;padding:.55rem .8rem;border-bottom:1px solid var(--line);font-size:.92rem}
+  .type-table th{background:var(--surface-2);color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+  .type-table tr:last-child td{border-bottom:0}
+  code.inline{background:var(--surface-2);border-radius:4px;padding:.08em .35em;font-family:var(--mono);font-size:.88em}
+  ul.rules{list-style:none;padding:0;margin:.6rem 0 0;max-width:46rem}
+  ul.rules li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem;margin-bottom:.55rem}
+  ul.rules .ok{color:var(--sea);font-weight:800}
+  ul.rules .no{color:var(--coral);font-weight:800}
+  .footnote{color:var(--muted);font-size:.9rem;margin-top:2.5rem;max-width:46rem}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner">
+  <img src="../svg/logo-horizontal.svg" alt="Aloha Social">
+  <span class="divider" aria-hidden="true"></span><span class="product">Directory</span>
+</div></header>
+<main class="wrap">
+  <p class="eyebrow">Aloha Social brand sheet</p>
+  <h1>Coral is the action, deep sea is the voice, sand is the room.</h1>
+  <p class="lead">The complete design concept lives in <strong>design-guidelines.md</strong>; values in <strong>design-tokens.json</strong> and <strong>aloha-brand.css</strong>. This sheet is the one-page visual summary.</p>
+
+  <h2>Colour</h2>
+  <div class="grid3">
+    <div class="card"><div class="swatch" style="background:#e8604c;color:#fff"><code>#E8604C</code></div>
+      <div class="card-body"><h3>Coral — brand</h3><p>The mark and large graphics. Text uses the text-safe step <code class="inline">#B14330</code> (5.65:1 on white).</p></div></div>
+    <div class="card"><div class="swatch" style="background:#0f4c5c;color:#fbf4ea"><code>#0F4C5C</code></div>
+      <div class="card-body"><h3>Deep sea</h3><p>Wordmark, headings, links and anything read at length (8.71:1 on sand).</p></div></div>
+    <div class="card"><div class="swatch" style="background:#fbf4ea;color:#0f4c5c"><code>#FBF4EA</code></div>
+      <div class="card-body"><h3>Sand</h3><p>Backgrounds and breathing room; the reverse wordmark is set in sand.</p></div></div>
+  </div>
+
+  <h2>Logos</h2>
+  <div class="grid2">
+    <div class="card"><div class="logo-cell"><img src="../svg/logo-horizontal.svg" alt="Aloha Social horizontal logo"></div>
+      <div class="card-body"><h3>Horizontal — default</h3><p>The mark beside the wordmark. The default — use this unless you have a reason not to. (Product suffixes such as “Directory” sit beside it, separated by a hairline, as in this page’s header.)</p></div></div>
+    <div class="card"><div class="logo-cell dark"><img src="../svg/logo-horizontal-on-dark.svg" alt="Aloha Social horizontal logo on dark"></div>
+      <div class="card-body"><h3>Horizontal, on dark</h3><p>Identical geometry with a sand wordmark, for deep-sea backgrounds.</p></div></div>
+    <div class="card"><div class="logo-cell"><img class="tall" src="../svg/logo-stacked.svg" alt="Aloha Social stacked logo"></div>
+      <div class="card-body"><h3>Stacked</h3><p>For square or narrow spaces.</p></div></div>
+    <div class="card"><div class="logo-cell"><img class="tall" src="../svg/mark.svg" alt="Aloha Social mark"></div>
+      <div class="card-body"><h3>The mark</h3><p>The @ stamen hibiscus alone — favicon, avatars, small placements.</p></div></div>
+  </div>
+
+  <h2>Type</h2>
+  <table class="type-table">
+    <tr><th>Face</th><th>Role</th><th>Weights</th><th>Licence</th></tr>
+    <tr><td><strong>Fredoka</strong></td><td>Wordmark (outlines in logo files), headings on aloha.social</td><td>300–700</td><td>SIL OFL</td></tr>
+    <tr><td><strong>Public Sans</strong></td><td>Body copy and interface text</td><td>100–900</td><td>SIL OFL</td></tr>
+    <tr><td><strong>IBM Plex Mono</strong></td><td>Labels, code, data and serials</td><td>400–600</td><td>SIL OFL</td></tr>
+  </table>
+  <p class="muted" style="margin-top:.6rem">Self-host fonts; never load from a third party. Products without the webfonts fall back to the system sans/mono stacks.</p>
+
+  <h2>Components</h2>
+  <p>
+    <a class="btn btn-primary" href="#">Primary action</a><a class="btn btn-sea" href="#">Sea action</a><a class="btn btn-outline" href="#">Outline</a><a class="btn btn-quiet" href="#">Quiet</a>
+  </p>
+  <p><span class="badge">Featured</span> <span class="badge sea">Listed</span></p>
+  <nav class="demo-nav" aria-label="Demo">
+    <a class="current" href="#">Servers</a><a href="#">Covenant</a><a href="#">Transparency</a>
+  </nav>
+
+  <h2>Rules</h2>
+  <ul class="rules">
+    <li><span class="ok">✓</span> Keep clear space of at least a quarter of the flower’s width — or the height of the @ — on every side.</li>
+    <li><span class="ok">✓</span> Use the mark on coral, sand, deep sea or plain light backgrounds.</li>
+    <li><span class="ok">✓</span> Scale the vector down as far as needed; below ~32px the mark reads as a simple flower, which is fine for favicons.</li>
+    <li><span class="no">✕</span> Recolour the mark, or swap the coral for something adjacent.</li>
+    <li><span class="no">✕</span> Stretch it, rotate it, add a shadow or a second outline.</li>
+    <li><span class="no">✕</span> Put it on a busy photograph, or inside somebody else’s frame.</li>
+  </ul>
+
+  <p class="footnote">Full concept: docs/design-guidelines.md · Tokens: design-tokens.json · CSS variables: aloha-brand.css · Assets: AlohaSocial/Logos (svg/ and png/).</p>
+</main>
+</body>
+</html>
